@@ -1,18 +1,47 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Great Plains Chatbot</title>
+  <title>Great Plains AI Assistant</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<header class="hero">
+  <div class="overlay">
+    <h1>Great Plains AI Assistant</h1>
+    <p>Intelligent support for products, equipment, dealer access, and agricultural solutions.</p>
+    <button>Explore Solutions</button>
+  </div>
+</header>
+
+<section class="features">
+  <div class="card">
+    <h2>Equipment Support</h2>
+    <p>Get instant answers about products, maintenance, and equipment usage.</p>
+  </div>
+
+  <div class="card">
+    <h2>Dealer Assistance</h2>
+    <p>Quickly locate dealer and support information.</p>
+  </div>
+
+  <div class="card">
+    <h2>AI Knowledge Assistant</h2>
+    <p>Ask natural language questions and receive intelligent responses.</p>
+  </div>
+</section>
+
 <div id="chatbot">
   <div id="chat-header">Great Plains Assistant</div>
+
   <div id="chat-messages">
-    <div class="bot-message">Hi! Ask me about Great Plains Manufacturing.</div>
+    <div class="bot-message">
+      Hi! Ask me about Great Plains products, divisions, dealers, or support information.
+    </div>
   </div>
+
   <div id="chat-input-area">
-    <input id="chat-input" placeholder="Type your question..." />
+    <input id="chat-input" placeholder="Ask a question..." />
     <button onclick="sendMessage()">Send</button>
   </div>
 </div>
